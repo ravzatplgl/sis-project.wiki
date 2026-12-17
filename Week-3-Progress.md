@@ -18,3 +18,9 @@ Next: update and delete commands, validation, logging, tests, CI, documentation.
 - One test proves a failed update is rolled back
 - Added the GitHub Actions workflow (PostgreSQL service, shellcheck, build, tests)
 - Wrote MANUAL.md and INSTALL.md
+
+### 17/12
+- Merged develop into main and created the v1.0 release
+- Pushed the final image (v1.0 and latest) to Docker Hub
+- Final checks: shellcheck clean, start.sh idempotent, 19 tests passed
+
