@@ -12,3 +12,9 @@ Next: update and delete commands, validation, logging, tests, CI, documentation.
 - Added update and delete commands (partial update in a single transaction)
 - Added input validation (ID, names, department, email) before any database call
 - Added a small logger with timestamps (INFO and ERROR)
+
+### 15/12 - 16/12
+- Added 11 unit tests and 8 integration tests (GoogleTest)
+- One test proves a failed update is rolled back
+- Added the GitHub Actions workflow (PostgreSQL service, shellcheck, build, tests)
+- Wrote MANUAL.md and INSTALL.md
