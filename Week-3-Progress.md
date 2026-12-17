@@ -7,3 +7,8 @@
 - Added the ./sis wrapper script and updated start.sh to run the list command
 
 Next: update and delete commands, validation, logging, tests, CI, documentation.
+
+### 13/12 - 14/12
+- Added update and delete commands (partial update in a single transaction)
+- Added input validation (ID, names, department, email) before any database call
+- Added a small logger with timestamps (INFO and ERROR)
